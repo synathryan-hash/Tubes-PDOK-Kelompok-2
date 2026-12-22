@@ -15,7 +15,9 @@ Proyek ini mengembangkan model komputasi untuk mengevaluasi dan mengoptimasi sis
 ## Luaran Proyek
 
 ### 1. Laporan Akhir
-[📄 Lihat Laporan UAS (PDF)]file:///C:/Users/Nabiel%20Guntur/Downloads/Laporan_Tubes_PDOK_Kelompok2_Sistem%20Energi%20Hibrida%20(1).pdf 
+
+### 1. Laporan Akhir
+[📄 Lihat Laporan UAS (PDF)](Laporan_Tubes_PDOK_Kelompok2_Sistem%20Energi%20Hibrida%20%281%29.pdf) 
 
 ### 2. Presentasi
 [📊 Lihat Presentasi UAS (PPTX)](UAS%20PDOK%20Kelompok%202.pptx)
