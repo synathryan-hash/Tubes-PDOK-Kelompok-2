@@ -1,0 +1,47 @@
+RINGKASAN SIMULASI ENERGI HIBRIDA - SELAT LARANTUKA
+Periode data: 1 Januari - 31 Desember 2024
+------------------------------------------------------
+Jumlah timestep per jam       :     8784
+Data arus kosong              :       48
+Jam kecepatan arus >= cut-in  :        0
+Jam dengan energi tidak cukup :       36
+ 
+PARAMETER MODEL
+Beban rata-rata               :    100.000 W
+Kapasitas Solar PV            :       .800 kWp
+Performance ratio PV          :       .800
+Diameter rotor turbin         :       .500 m
+Cut-in turbin                 :       .500 m/s
+Kapasitas baterai             :      5.000 kWh
+SOC minimum                   :     20.000 %
+SOC awal                      :     80.000 %
+ 
+HASIL ENERGI
+Total energi PV               :     1331.780 kWh
+Total energi turbin           :      .000000 kWh
+Total energi beban            :      878.400 kWh
+Energi tidak terpenuhi        :        2.798 kWh
+Energi terbuang               :      403.370 kWh
+Reliabilitas energi           :    99.6814 %
+SOC akhir                     :     85.882 %
+ 
+STATISTIK DATA MASUKAN
+Radiasi minimum               :         .000 Wh/m2 per jam
+Radiasi maksimum              :     1026.070 Wh/m2 per jam
+Radiasi rata-rata             :      236.897 Wh/m2 per jam
+Kecepatan arus minimum valid  :       .00100 m/s
+Kecepatan arus maksimum valid :       .26070 m/s
+Kecepatan arus rata-rata      :       .04345 m/s
+Tinggi pasut minimum          :     -1.45117 m
+Tinggi pasut maksimum         :      1.05859 m
+Rentang pasut                 :      2.50977 m
+Tinggi pasut rata-rata        :      -.00513 m
+ 
+CATATAN MODEL
+1. Daya turbin dihitung dari kecepatan arus dan luas rotor.
+2. Data pasut dicatat untuk analisis; tidak langsung menjadi daya turbin.
+3. Baris arus kosong diperlakukan sebagai 0 m/s (konservatif).
+4. Parameter turbin adalah asumsi awal, bukan datasheet alat.
+5. T2M disimpan sebagai informasi; koreksi temperatur PV belum diterapkan.
+6. Program ini mensimulasikan baseline, bukan optimasi biaya.
+7. Timestamp NASA masih berlabel LST; verifikasi basis waktu untuk final.

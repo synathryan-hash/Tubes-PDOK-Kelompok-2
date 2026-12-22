@@ -1,0 +1,25 @@
+ ==================================================
+ OPTIMASI ENERGI HIBRIDA SELAT LARANTUKA 2024
+ ==================================================
+ Jumlah timestep          :     8784
+ Data arus kosong         :       48
+ Arus maksimum            :       .261 m/s
+ --- DESAIN AWAL (0,8 kWp; 0,5 m; 5 kWh) ---
+ Energi tidak terpenuhi   :      3.839 kWh
+ Reliabilitas             :    99.5630 %
+ Biaya indikatif (Rp)     :      42000000.
+ --- HASIL OPTIMASI ---
+ Kapasitas PV             :       1.40 kWp
+ Diameter rotor turbin    :        .30 m
+ Kapasitas baterai        :       3.00 kWh
+ Biaya indikatif (Rp)     :      36600000.
+ Energi PV                :   2102.522 kWh
+ Energi turbin            :       .000 kWh
+ Kebutuhan energi         :    878.400 kWh
+ Energi tidak terpenuhi   :       .683 kWh
+ Energi terbuang          :   1173.945 kWh
+ Reliabilitas             :    99.9222 %
+ SOC akhir                :     77.212 %
+ CATATAN: arus di bawah cut-in, turbin tidak menghasilkan energi.
+ Diameter terpilih hanya karena paling murah.
+ Harga masih ilustrasi. Arus kosong dianggap 0 m/s.
